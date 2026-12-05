@@ -4834,7 +4834,7 @@
 	)
 	(gr_rect
 		(start 35.575 31.875)
-		(end 140.575 102.875)
+		(end 140.575 102.95)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -4954,7 +4954,7 @@
 			(units 3)
 			(units_format 0)
 			(precision 4)
-			(override_value "71")
+			(override_value "71.075")
 			(suppress_zeroes yes)
 		)
 		(style
@@ -4966,7 +4966,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "71"
+		(gr_text "71.075"
 			(at 147.825 67.4125 90)
 			(layer "Dwgs.User")
 			(uuid "d2f0dce6-4b6e-448e-8098-b3d8063e063f")

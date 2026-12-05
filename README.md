@@ -32,7 +32,7 @@ With this project's prototype I managed to win the 3rd place at the **FutureShap
 
 ---
 
-## PCB Layout & Design Guidelines
+## PCB Layout
 The printed circuit board (PCB) was routed following standard practices such as:
 
 * **2-Layer Stackup Strategy:**
